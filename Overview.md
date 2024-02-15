@@ -12,7 +12,7 @@ The Immune platform ELM ecosystem is tailored to meet the unique needs of client
 * Applications or Modules developed on Passport by ELM Solutions partners
 * Applications that clients choose to integrate with Passport
 
-Learn more about Features and Echo system.
+Learn more about [Features](https://github.com/AvidWritings/Immune_ELMS_Docs/wiki/Features).
 
 
 
