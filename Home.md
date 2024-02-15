@@ -1,6 +1,6 @@
 # Immune Enterprise Legal Management System
 
-<img alt="ELMS" src="https://industrywired.com/wp-content/webp-express/webp-images/uploads/2021/10/Top-5-Legal-AI-Startups-That-are-Changing-Indian-Legal-Industry.jpg.webp">
+<img alt="ELMS" src="https://www.leanlaw.co/wp-content/uploads/1535426_InvoicesCommunicate_Blog-Post-Hero-Image_1200X630_010523.png">
 
 **Welcome to the Immune ELMS Wiki!**
 
