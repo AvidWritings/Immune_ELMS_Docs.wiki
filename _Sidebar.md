@@ -1,5 +1,4 @@
-**Home**
-* Getting Started
+**Getting Started**
 * Overview
 * Features 
 * Echo System
