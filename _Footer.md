@@ -2,8 +2,7 @@
 
 ## [Home] (https://github.com/AvidWritings/Immune_ELMS_Docs/wiki)
 
-## Key Features
+# Key Features
 
-### Feature 1
-
-### Feature 2
+## Feature 1
+## Feature 2
