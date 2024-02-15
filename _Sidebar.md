@@ -8,4 +8,3 @@
 * Technology Platform
 * Applications
 * Modules
-* Connectors
