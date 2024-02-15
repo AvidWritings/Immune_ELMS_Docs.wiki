@@ -1,4 +1,4 @@
-**Home**
+**[Home](https://github.com/AvidWritings/Immune_ELMS_Docs/wiki)**
 
 **Getting Started**
 * [Overview](https://github.com/AvidWritings/Immune_ELMS_Docs/wiki/Overview)
